@@ -1,0 +1,25 @@
+module.exports = {
+  presets: ['module:metro-react-native-babel-preset'],
+  plugins: [
+    'react-native-reanimated/plugin',
+    [
+      'module-resolver',
+      {
+        root: ['./src'],
+        extensions: ['.ios.js', '.android.js', '.js', '.ts', '.tsx', '.json'],
+        alias: {
+          '@': './src',
+          '@components': './src/components',
+          '@screens': './src/screens',
+          '@utils': './src/utils',
+          '@database': './src/database',
+          '@algorithms': './src/algorithms',
+          '@theme': './src/theme',
+          '@store': './src/store',
+          '@audio': './src/audio',
+          '@localization': './src/localization',
+        },
+      },
+    ],
+  ],
+};

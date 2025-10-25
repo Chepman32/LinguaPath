@@ -1,0 +1,129 @@
+{
+  "common": {
+    "continue": "Continue",
+    "skip": "Skip",
+    "next": "Next",
+    "back": "Back",
+    "cancel": "Cancel",
+    "done": "Done",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "splash": {
+    "tagline": "Learn Languages Naturally"
+  },
+  "languageSelection": {
+    "nativeTitle": "What language do you speak?",
+    "nativeSubtitle": "We'll use this to personalize your learning",
+    "targetTitle": "What language do you want to learn?",
+    "targetSubtitle": "You can add more languages later",
+    "learners": "{{count}} learners",
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    }
+  },
+  "onboarding": {
+    "goalTitle": "What's your goal?",
+    "goals": {
+      "travel": "Travel",
+      "career": "Career",
+      "education": "Education",
+      "family": "Family & Friends",
+      "interest": "Personal Interest",
+      "other": "Other"
+    },
+    "dailyTime": "Daily time commitment",
+    "timeLabels": {
+      "casual": "Casual",
+      "regular": "Regular",
+      "serious": "Serious"
+    },
+    "proficiencyTitle": "Your current level in {{language}}?",
+    "levels": {
+      "beginner": "Complete Beginner",
+      "beginnerDesc": "I know nothing",
+      "elementary": "Elementary",
+      "elementaryDesc": "I know a few words",
+      "intermediate": "Intermediate",
+      "intermediateDesc": "I can have basic conversations",
+      "advanced": "Advanced",
+      "advancedDesc": "I'm fluent but want to improve"
+    }
+  },
+  "home": {
+    "title": "Home",
+    "streak": "{{count}} day streak",
+    "dailyGoal": "Daily Goal",
+    "continueLesson": "Continue Lesson",
+    "startPractice": "Start Today's Practice",
+    "continueLearning": "Continue Learning",
+    "reviewVocabulary": "Review Vocabulary",
+    "cardsReady": "{{count}} cards ready",
+    "achievements": "Recent Achievements",
+    "viewAll": "View All"
+  },
+  "lesson": {
+    "complete": "Lesson Complete!",
+    "xpEarned": "{{xp}} XP earned",
+    "accuracy": "Accuracy: {{percent}}%",
+    "stars": "{{count}} stars",
+    "nextLesson": "Next Lesson",
+    "retry": "Retry Lesson",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "tryAgain": "Try Again",
+    "hint": "Hint",
+    "skip": "Skip"
+  },
+  "vocabulary": {
+    "title": "Vocabulary",
+    "all": "All",
+    "learning": "Learning",
+    "mastered": "Mastered",
+    "weak": "Weak",
+    "search": "Search words...",
+    "practice": "Practice",
+    "addWord": "Add Word"
+  },
+  "progress": {
+    "title": "Progress",
+    "overview": "Overview",
+    "stats": {
+      "wordsLearned": "Words Learned",
+      "lessonsCompleted": "Lessons Completed",
+      "xpEarned": "XP Earned",
+      "timeSpent": "Time Spent"
+    },
+    "charts": {
+      "activity": "Activity",
+      "xpOverTime": "XP Over Time",
+      "accuracy": "Accuracy Trends"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "learning": "Learning Preferences",
+    "appearance": "Appearance",
+    "notifications": "Notifications",
+    "data": "Data & Privacy",
+    "about": "About",
+    "theme": "Theme",
+    "themeOptions": {
+      "light": "Light",
+      "dark": "Dark",
+      "auto": "Auto"
+    },
+    "dailyGoal": "Daily Goal",
+    "reminderTime": "Reminder Time",
+    "soundEffects": "Sound Effects",
+    "hapticFeedback": "Haptic Feedback",
+    "logout": "Log Out"
+  }
+}
